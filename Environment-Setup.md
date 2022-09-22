@@ -13,8 +13,8 @@ Select your operating system and then download and install the application
 ![pgAdmin_RegisterServer3](https://user-images.githubusercontent.com/91506914/191725766-c4d2be15-163d-4ed8-b92e-dcb9fdbc522f.png)
 password.  the IP, username and password will be sent to you independently.
 6.  Hit "Save" and then it should connect!  If you get an error check that the IP is correct, and so is your username and password.  If they are all accurate, reach out to @stantonp7 to reconfigure your credentials.
-7. After connecting if you 
+7. After connecting if you expand the server you should see 3 databases.  the one we will be using is called "main".
 ![pgAdmin_RegisterServer4](https://user-images.githubusercontent.com/91506914/191725787-2af190c1-30fb-4e2a-be0f-e2dbe58fc5af.png)
-expand the server you should see 3 databases.  the one we will be using is called "main".
+
 
 
