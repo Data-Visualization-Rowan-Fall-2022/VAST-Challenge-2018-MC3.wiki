@@ -6,6 +6,7 @@ Select your operating system and then download and install the application
 1. Open up pgAdmin
 2. If it is your first time it will ask you to create a master password.  You can set it to whatever you want, this is specific to you.  You will have to enter this every time you open pgAdmin
 3.If it's your first login it might prompt you to add a server, if not you can right click on "Servers" and then mouse over "Register" and then click "Server"
+![pgAdmin_RegisterServer1](https://user-images.githubusercontent.com/91506914/191725658-dc9bc298-a2af-47dc-984a-a7e2bdd6d8ed.png)
 4. In the dialog that pops up, give it a "Name".  This is specific to you you can call it whatever you want.  
 5. Click on "Connection" and then enter the DB IP in "Host name/address".  Change username from "postgres" to your username and enter in your password for password.  the IP, username and password will be sent to you independently.
 6.  Hit "Save" and then it should connect!  If you get an error check that the IP is correct, and so is your username and password.  If they are all accurate, reach out to @stantonp7 to reconfigure your credentials.
